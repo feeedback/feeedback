@@ -9,7 +9,7 @@
 <!-- ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=feeedback&hide=css,html&layout=compact)  -->
 <!-- [![Stats](https://github-readme-stats.vercel.app/api/wakatime?username=risok&langs_count=6&layout=compact)](https://github.com/anuraghazra/github-readme-stats)  -->
 
-### [My pet projects](https://github.com/search?q=%40feeedback+%23pet-project)
+### [My pet projects [before the AI era]](https://github.com/search?q=%40feeedback+%23pet-project)
 
 *   [<img src="https://simpleicons.org/icons/github.svg" alt="github" height="16"> **Twitch chat bot - Aligulac API**](https://github.com/feeedback/twitch_chat_bot_aligulac)&nbsp;&nbsp;&nbsp;[<img src="https://raw.githubusercontent.com/feeedback/feeedback/refs/heads/main/assets/demo.svg" alt="(demo)" height="16">](https://www.twitch.tv/aligulac_bot) &thinsp;•&thinsp; _Cтатистика и предсказание исхода противостояний киберспортсменов по Starcraft 2_
  *   <img src="https://raw.githubusercontent.com/feeedback/feeedback/refs/heads/main/assets/in_progress.svg" alt="(in development)" height="18">&nbsp;&nbsp;[<img src="https://simpleicons.org/icons/github.svg" alt="github" height="16"> **Telegram bot - customizable search vacancies**](https://github.com/feeedback/vacancies_bot) &thinsp;•&thinsp; _Поиск и подписки на новые вакансии по своему гибкому фильтру_   
